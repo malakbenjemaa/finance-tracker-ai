@@ -9,6 +9,8 @@ from datetime import datetime, date
 from pathlib import Path
 import tempfile
 import os
+import numpy as np
+from sklearn.linear_model import LinearRegression
 
 from src.utils import inject_custom_css, format_currency, render_kpi_card
 
@@ -228,35 +230,83 @@ def filter_data_custom(
 
 def plot_balance_evolution(df: pd.DataFrame):
     """
-    Génère un graphique d'évolution du solde cumulé.
+    Génère un graphique d'évolution du solde cumulé
+    et une prévision linéaire sur les prochains mois.
     """
     if df.empty:
         fig = px.line(x=[], y=[], title="Évolution du Solde")
         fig.update_layout(height=400)
-        return fig
-    
-    timeline_df = df.copy()
-    timeline_df = timeline_df.sort_values('Date', ascending=True)
-    timeline_df['Solde_Cumule'] = timeline_df['Montant'].cumsum()
-    
-    fig = px.line(
-        timeline_df,
-        x='Date',
-        y='Solde_Cumule',
-        title="Évolution du Solde Cumulé",
-        labels={'Date': 'Date', 'Solde_Cumule': 'Solde (€)'}
+        return fig, 0.0
+
+    # Agrégation par mois pour lisser la tendance
+    trend_df = df.copy()
+    trend_df = trend_df.sort_values("Date", ascending=True)
+    trend_df["Mois"] = trend_df["Date"].dt.to_period("M").dt.to_timestamp("M")
+
+    monthly = (
+        trend_df.groupby("Mois", as_index=False)["Montant"]
+        .sum()
+        .sort_values("Mois")
+        .reset_index(drop=True)
     )
-    
+    monthly["Solde_Cumule"] = monthly["Montant"].cumsum()
+
+    # Préparation des données pour la régression linéaire
+    X = monthly["Mois"].map(datetime.toordinal).to_numpy().reshape(-1, 1)
+    y = monthly["Solde_Cumule"].to_numpy()
+
+    future_months = pd.DatetimeIndex([])
+    y_future = np.array([])
+
+    if len(monthly) >= 2:
+        model = LinearRegression()
+        model.fit(X, y)
+
+        # Prévision sur les 6 prochains mois calendaires
+        last_month = monthly["Mois"].max()
+        future_months = pd.date_range(
+            last_month + pd.offsets.MonthEnd(1),
+            periods=6,
+            freq="M",
+        )
+        X_future = future_months.map(datetime.toordinal).to_numpy().reshape(-1, 1)
+        y_future = model.predict(X_future)
+
+    # Courbe historique
+    fig = px.line(
+        monthly,
+        x="Mois",
+        y="Solde_Cumule",
+        title="Évolution du Solde Cumulé (Historique & Prévision)",
+        labels={"Mois": "Mois", "Solde_Cumule": "Solde (€)"},
+    )
+
+    # Ajout de la courbe de prévision (si disponible)
+    if len(future_months) > 0:
+        fig.add_scatter(
+            x=future_months,
+            y=y_future,
+            mode="lines",
+            name="Prévision (6 mois)",
+            line=dict(color="red", dash="dash"),
+        )
+
     fig.update_layout(
         height=400,
-        plot_bgcolor='rgba(0,0,0,0)',
-        paper_bgcolor='rgba(0,0,0,0)',
+        plot_bgcolor="rgba(0,0,0,0)",
+        paper_bgcolor="rgba(0,0,0,0)",
         font=dict(family="Arial, sans-serif", size=12),
-        xaxis=dict(gridcolor='rgba(200,200,200,0.2)'),
-        yaxis=dict(gridcolor='rgba(200,200,200,0.2)')
+        xaxis=dict(gridcolor="rgba(200,200,200,0.2)"),
+        yaxis=dict(gridcolor="rgba(200,200,200,0.2)"),
     )
-    
-    return fig
+
+    # Solde prévu à l'horizon (dernier point prédit ou dernier solde connu)
+    if len(y_future) > 0:
+        solde_prevu = float(y_future[-1])
+    else:
+        solde_prevu = float(monthly["Solde_Cumule"].iloc[-1])
+
+    return fig, solde_prevu
 
 
 def plot_expenses_by_category_bar(df: pd.DataFrame):
@@ -407,10 +457,11 @@ if filtered_df is not None and not filtered_df.empty:
     # Section des graphiques
     st.header("📊 Analyses Visuelles")
     
-    # Graphique d'évolution du solde
+    # Graphique d'évolution du solde + prévision
     st.subheader("Évolution du Solde")
-    fig_balance = plot_balance_evolution(filtered_df)
+    fig_balance, solde_prevu_6_mois = plot_balance_evolution(filtered_df)
     st.plotly_chart(fig_balance, use_container_width=True)
+    st.metric("Solde prévu dans 6 mois", format_currency(solde_prevu_6_mois))
     
     # Graphique des dépenses par catégorie
     st.subheader("Dépenses par Catégorie")
