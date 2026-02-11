@@ -280,6 +280,12 @@ def plot_balance_evolution(df: pd.DataFrame):
         title="Évolution du Solde Cumulé (Historique & Prévision)",
         labels={"Mois": "Mois", "Solde_Cumule": "Solde (€)"},
     )
+    
+    # Mise à jour de la couleur de la ligne historique
+    fig.update_traces(
+        line=dict(color='#4ECDC4', width=3),
+        selector=dict(mode='lines')
+    )
 
     # Ajout de la courbe de prévision (si disponible)
     if len(future_months) > 0:
@@ -288,16 +294,44 @@ def plot_balance_evolution(df: pd.DataFrame):
             y=y_future,
             mode="lines",
             name="Prévision (6 mois)",
-            line=dict(color="red", dash="dash"),
+            line=dict(color="#FF6B6B", dash="dash", width=3),
         )
 
     fig.update_layout(
-        height=400,
+        height=450,
         plot_bgcolor="rgba(0,0,0,0)",
         paper_bgcolor="rgba(0,0,0,0)",
-        font=dict(family="Arial, sans-serif", size=12),
-        xaxis=dict(gridcolor="rgba(200,200,200,0.2)"),
-        yaxis=dict(gridcolor="rgba(200,200,200,0.2)"),
+        font=dict(family="Arial, sans-serif", size=12, color="#FFFFFF"),
+        title=dict(
+            font=dict(size=16, color="#FFFFFF"),
+            x=0.02,
+            xanchor='left',
+            pad=dict(b=10)
+        ),
+        margin=dict(l=70, r=50, t=80, b=60),
+        xaxis=dict(
+            gridcolor="rgba(255,255,255,0.1)",
+            color="#FFFFFF",
+            showgrid=True,
+            zeroline=False
+        ),
+        yaxis=dict(
+            gridcolor="rgba(255,255,255,0.1)",
+            color="#FFFFFF",
+            showgrid=True,
+            zeroline=False
+        ),
+        legend=dict(
+            orientation="h",
+            yanchor="bottom",
+            y=1.02,
+            xanchor="right",
+            x=1,
+            bgcolor="rgba(0,0,0,0.5)",
+            font=dict(color="#FFFFFF", size=11),
+            bordercolor="rgba(255,255,255,0.2)",
+            borderwidth=1
+        )
     )
 
     # Solde prévu à l'horizon (dernier point prédit ou dernier solde connu)
@@ -336,13 +370,29 @@ def plot_expenses_by_category_bar(df: pd.DataFrame):
     )
     
     fig.update_layout(
-        height=400,
+        height=450,
         showlegend=False,
         plot_bgcolor='rgba(0,0,0,0)',
         paper_bgcolor='rgba(0,0,0,0)',
-        font=dict(family="Arial, sans-serif", size=12),
-        xaxis=dict(gridcolor='rgba(200,200,200,0.2)'),
-        yaxis=dict(gridcolor='rgba(200,200,200,0.2)')
+        font=dict(family="Arial, sans-serif", size=12, color="#FFFFFF"),
+        title=dict(
+            font=dict(size=16, color="#FFFFFF"),
+            x=0.02,
+            xanchor='left',
+            pad=dict(b=10)
+        ),
+        margin=dict(l=150, r=50, t=80, b=60),
+        xaxis=dict(
+            gridcolor='rgba(255,255,255,0.1)',
+            color="#FFFFFF",
+            showgrid=True,
+            zeroline=False
+        ),
+        yaxis=dict(
+            gridcolor='rgba(255,255,255,0.1)',
+            color="#FFFFFF",
+            automargin=True
+        )
     )
     
     return fig
