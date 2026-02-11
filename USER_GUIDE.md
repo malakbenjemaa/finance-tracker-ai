@@ -1,203 +1,28 @@
-# 📖 Guide Utilisateur - Financial Budget Tracker V2
+# Guide Utilisateur - Financial Budget Tracker
 
-## 🎯 Introduction
+Ce guide décrit l'utilisation minimale de l'application.
 
-Bienvenue dans Financial Budget Tracker V2 ! Ce guide vous aidera à exploiter toutes les fonctionnalités de l'application.
+Lancement
+- Activer l'environnement virtuel (Windows PowerShell): `.\venv\Scripts\Activate.ps1`
+- Installer dépendances: `pip install -r requirements.txt`
+- Lancer: `streamlit run app_v2.py`
 
----
+Données
+- Format CSV attendu: `Date;Description;Debit;Credit;Sub-category;Category;Category Type;Month Number;Weekday;Amount`
+- Séparateur: `;` | Encodage: `ISO-8859-1`
+- Le champ `Amount` est calculé comme `Credit - Debit` si absent
+- Devise par défaut: Dinar tunisien (Dt)
 
-## 🚀 Démarrage
+Fonctions principales
+- KPI: Revenus, Dépenses, Solde
+- Graphiques: Évolution du solde, Sunburst catégories, Revenus vs Dépenses, Détection d'anomalies
+- ML: prédiction (6 mois) et détection d'anomalies (Isolation Forest)
 
-### Lancement de l'Application
+Dépannage
+- Si le CSV ne charge pas: vérifier séparateur et encodage
+- Si modules manquent: `pip install -r requirements.txt`
 
-```bash
-# 1. Activer l'environnement virtuel
-.\venv\Scripts\Activate.ps1  # Windows PowerShell
-
-# 2. Lancer l'application
-streamlit run app.py
-```
-
-L'application s'ouvre automatiquement à : `http://localhost:8501`
-
----
-
-## 🎨 Interface Principale
-
-### Header
-```
-┌─────────────────────────────────────────────────────────┐
-│ 💰 Financial Budget Tracker V2          | 🌙 Dark      │
-│ Dashboard Intelligent avec ML & Prédictions             │
-└─────────────────────────────────────────────────────────┘
-```
-
-- **Titre** : Nom de l'application
-- **Bouton Dark/Light** : Bascule entre les modes d'affichage
-
----
-
-## 🔧 Sidebar (Barre Latérale)
-
-### Section 1 : Configuration
-
-#### 📂 Chargement du Fichier
-1. Cliquez sur **"Browse files"**
-2. Sélectionnez votre fichier CSV
-3. L'application valide et charge les données automatiquement
-
-**Format accepté :**
-- Séparateur : `;`
-- Encodage : `ISO-8859-1`
-- Colonnes requises : Date, Description, Debit, Credit, Category, etc.
-
-#### 📊 Statistiques
-```
-✅ 486 transactions chargées
-📅 Période: 04/01/2021 → 31/10/2021
-```
-
-### Section 2 : Filtres
-
-#### 📅 Filtre de Période
-- **Double date picker** : Sélectionnez date de début et de fin
-- **Raccourcis** : Cliquez sur les dates pour ouvrir le calendrier
-- **Réinitialisation** : Sélectionnez la période complète
-
-#### 📂 Filtre par Catégories
-- **Multi-select** : Sélectionnez plusieurs catégories
-- **Désélectionner** : Cliquez sur la croix (×) de chaque catégorie
-- **Tout sélectionner** : Par défaut, toutes sont sélectionnées
-
-#### 💳 Filtre par Type
-- **Income** : Affiche uniquement les revenus
-- **Expense** : Affiche uniquement les dépenses
-- **Les deux** : Affiche tout (par défaut)
-
-#### Compteur de Filtres
-```
-486 transactions filtrées
-```
-Mise à jour en temps réel selon vos filtres.
-
----
-
-## 📊 Section KPIs (Indicateurs Clés)
-
-### Cartes de Performance
-
-#### 💵 Total Revenus
-- **Montant** : Somme de tous les revenus (Credit)
-- **Sous-titre** : Nombre de transactions de revenus
-- **Couleur** : Vert émeraude (gradient)
-
-#### 💳 Total Dépenses
-- **Montant** : Somme de toutes les dépenses (Debit)
-- **Sous-titre** : Nombre de transactions de dépenses
-- **Couleur** : Rouge corail (gradient)
-
-#### 💰 Solde Net
-- **Montant** : Revenus - Dépenses
-- **Sous-titre** : Moyenne des dépenses
-- **Couleur** : Vert si positif, Rouge si négatif
-
-#### 📈 Transactions
-- **Nombre** : Total de transactions affichées
-- **Sous-titre** : Nombre de catégories uniques
-- **Couleur** : Gris neutre
-
----
-
-## 🤖 Section Machine Learning
-
-### 🤖 Modèle de Prédiction
-```
-Score Train: 85.23%
-Score Test: 82.15%
-Échantillons: 486
-```
-
-**Interprétation :**
-- **Score Train** : Précision sur les données d'entraînement
-- **Score Test** : Précision sur les données de test
-- **>70% = Bon modèle**
-
-### 🔍 Détection d'Anomalies
-```
-Anomalies détectées: 25 (5.1%)
-Échantillons analysés: 486
-```
-
-**Interprétation :**
-- **5% d'anomalies** : Taux normal
-- **>10%** : Dataset potentiellement problématique
-
-### 🔮 Solde Prévu (6 mois)
-- **Prédiction** : Estimation du solde dans 6 mois
-- **Évolution** : Différence par rapport au solde actuel
-- **Couleur** : Vert si positif, Rouge si négatif
-
----
-
-## 📈 Graphiques Interactifs
-
-### 1. Évolution du Solde Cumulé
-
-**Fonctionnalités :**
-- **Ligne verte** : Solde historique
-- **Ligne rouge pointillée** : Prédiction sur 6 mois
-- **Hover** : Survolez pour voir les détails
-- **Zoom** : Cliquez-glissez pour zoomer
-- **Reset** : Double-clic pour réinitialiser
-
-**Interprétation :**
-- Tendance à la hausse ✅ : Bonne gestion
-- Tendance à la baisse ⚠️ : Attention aux dépenses
-
-### 2. Hiérarchie des Catégories (Sunburst)
-
-**Fonctionnalités :**
-- **Cercle central** : Total des dépenses
-- **Cercle intermédiaire** : Catégories principales
-- **Cercle externe** : Sous-catégories
-- **Clic** : Zoomer sur une catégorie
-- **Hover** : Montant + Pourcentage du parent
-
-**Navigation :**
-1. Cliquez sur une catégorie pour zoomer
-2. Cliquez au centre pour remonter
-3. Les couleurs représentent les montants (rouge = élevé)
-
-### 3. Revenus vs Dépenses
-
-**Fonctionnalités :**
-- **Barres vertes** : Revenus mensuels
-- **Barres rouges** : Dépenses mensuelles
-- **Comparaison** : Identifiez les mois problématiques
-
-**Analyse :**
-- **Barres vertes > rouges** : Mois positif ✅
-- **Barres rouges > vertes** : Mois déficitaire ⚠️
-
-### 4. Dépenses par Catégorie
-
-**Fonctionnalités :**
-- **Barres horizontales** : Plus lisible pour les longs noms
-- **Tri** : Du plus petit au plus grand
-- **Couleurs** : Alternance pour la lisibilité
-
-**Utilisation :**
-- Identifiez les catégories les plus coûteuses
-- Ciblez les optimisations possibles
-
-### 5. Dépenses par Jour de Semaine
-
-**Fonctionnalités :**
-- **Moyenne par jour** : Lun, Mar, Mer, Jeu, Ven, Sam, Dim
-- **Gradient** : Du vert au rouge selon le montant
-
-**Analyse :**
-- **Pic en weekend** : Normal (loisirs)
+Pour détails avancés, consultez les fichiers dans `src/`.
 - **Pic en semaine** : À investiguer
 
 ### Contrôles Communs (Tous les Graphiques)

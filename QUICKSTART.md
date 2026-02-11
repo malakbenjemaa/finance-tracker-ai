@@ -95,75 +95,31 @@ Utilisez le **bouton "📂 Charger un fichier CSV"** dans la sidebar.
 Date;Description;Debit;Credit;Sub-category;Category;Category Type;Month Number;Weekday;Amount
 1/4/21;Coffee;5;;Coffee;Dining Out;Expense;1;lun;-5
 ```
+Quick Start
 
-**Important** :
-- Séparateur : `;` (point-virgule)
-- Encodage : `ISO-8859-1`
-- Format date : `MM/DD/YY`
+1. Activer l'environnement virtuel (PowerShell):
 
----
-
-## 🐛 Problèmes Courants
-
-### ❌ "ModuleNotFoundError: No module named 'sklearn'"
-**Solution** :
-```bash
-pip install scikit-learn
+```powershell
+.\venv\Scripts\Activate.ps1
 ```
 
-### ❌ "Erreur lors du chargement: Colonnes manquantes"
-**Solution** : Vérifiez que votre CSV contient toutes les colonnes requises (voir format ci-dessus)
+2. Installer les dépendances:
 
-### ❌ "UnicodeDecodeError"
-**Solution** : Assurez-vous que votre fichier CSV est encodé en `ISO-8859-1`
+```bash
+pip install -r requirements.txt
+```
 
-### ❌ "Aucune donnée valide après nettoyage"
-**Solution** : 
-- Vérifiez le format des dates (MM/DD/YY)
-- Vérifiez que les colonnes Debit et Credit contiennent des nombres
-- Vérifiez qu'il y a des valeurs dans Description et Category
+3. Lancer l'application:
 
----
+```bash
+streamlit run app_v2.py
+```
 
-## 📈 Comprendre les Métriques ML
+Ouvrir: `http://localhost:8501`
 
-### Modèle de Prédiction
-- **Score Train** : Précision sur les données d'entraînement (>70% = bon)
-- **Score Test** : Précision sur les données de test (proche du train = pas de surapprentissage)
-- **Feature Importance** : Montre l'importance de Month Number vs Weekday
+Notes rapides
+- CSV: `Date;Description;Debit;Credit;Sub-category;Category;Category Type;Month Number;Weekday;Amount`
+- Séparateur: `;` | Encodage: `ISO-8859-1`
+- Devise par défaut: Dinar tunisien (Dt)
 
-### Détecteur d'Anomalies
-- **Taux d'anomalies** : ~5% est normal (paramètre par défaut)
-- **Anomalies détectées** : Nombre de transactions suspectes
-- **Score d'anomalie** : Plus le score est négatif, plus la transaction est anormale
-
----
-
-## 🔥 Astuces Pro
-
-1. **Export des données** : Utilisez le bouton "Download" sur les tableaux pour exporter en CSV
-2. **Screenshots** : Utilisez l'icône 📷 en haut des graphiques Plotly pour télécharger en PNG
-3. **Partage** : Déployez sur Streamlit Cloud pour partager avec votre équipe
-4. **Performance** : Pour de gros datasets (>10,000 lignes), réduisez la plage de dates
-
----
-
-## 📱 Prochaines Étapes
-
-1. Explorez toutes les visualisations
-2. Testez les filtres avancés
-3. Analysez les anomalies détectées
-4. Consultez les prédictions à 6 mois
-5. Personnalisez les couleurs selon vos préférences
-
----
-
-## 💡 Besoin d'Aide ?
-
-- **Documentation complète** : Voir `README_V2.md`
-- **Structure du code** : Tous les modules sont dans le dossier `src/`
-- **Dataset exemple** : `Dataset.csv` (488 transactions)
-
----
-
-**Bon tracking financier ! 💰📈**
+Si problème de dépendances: `pip install -r requirements.txt`

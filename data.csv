@@ -1,0 +1,225 @@
+Date;Description;Debit;Credit;Sub-category;Category;Category Type;Month Number;Weekday;Amount
+4/17/25;Data With Decision;;5000;Data with Decision;Salary;Income;4;jeu;5200
+4/17/25;Drink;5;;Coffee;Dining Out;Expense;4;jeu;-6
+4/18/25;Estate Mangement;900;;Rent;Living Expenses;Expense;4;ven;-950
+4/18/25;Financail upgrade;150;;Cash loan;Transport;Expense;4;ven;-160
+4/18/25;Drink;5;;Coffee;Dining Out;Expense;4;ven;-6
+4/19/25;Drink;5;;Coffee;Dining Out;Expense;4;sam;-6
+4/20/25;Drink;5;;Coffee;Dining Out;Expense;4;dim;-6
+4/21/25;Drink;5;;Coffee;Dining Out;Expense;4;lun;-6
+4/21/25;Green's;155;;Groceries;Living Expenses;Expense;4;lun;-165
+4/24/25;Power source;50;;Gas/Electrics;Living Expenses;Expense;4;jeu;-55
+4/24/25;Drink;5;;Coffee;Dining Out;Expense;4;jeu;-6
+4/26/25;Fuel;77;;Coffee;Dining Out;Expense;4;sam;-82
+4/26/25;Drink;5;;Coffee;Dining Out;Expense;4;sam;-6
+4/28/25;Green's;135;;Groceries;Living Expenses;Expense;4;lun;-145
+4/28/25;Drink;5;;Coffee;Dining Out;Expense;4;lun;-6
+4/29/25;Cinemas;40;;Entertainment;Discretionary;Expense;4;mar;-45
+4/29/25;Fashionistas;98;;Clothes;Discretionary;Expense;4;mar;-105
+4/29/25;Burger;52;;Restaurant;Dining Out;Expense;4;mar;-58
+4/30/25;Uba;28;;Taxi;Transport;Expense;4;mer;-32
+5/1/25;Onlne earning;;4500;YouTube;Passive;Income;5;jeu;4700
+5/1/25;Drink;5;;Coffee;Dining Out;Expense;5;jeu;-6
+5/2/25;Onlne earning;;4500;Teachable;Passive;Income;5;ven;4700
+5/2/25;Phone;40;;Phone;Living Expenses;Expense;5;ven;-45
+5/3/25;Sallah give away;45;;Gifts;Discretionary;Expense;5;sam;-50
+5/3/25;Online streaming;32;;Entertainment;Discretionary;Expense;5;sam;-36
+5/5/25;Green's;170;;Groceries;Living Expenses;Expense;5;lun;-180
+5/6/25;Suya;37;;Restaurant;Dining Out;Expense;5;mar;-42
+5/7/25;Oha soup/White soup;12;;Restaurant;Dining Out;Expense;5;mer;-14
+5/8/25;Orphanage;55;;Donation;Charity;Expense;5;jeu;-60
+5/8/25;Fuel;63;;Fueling;Transport;Expense;5;jeu;-68
+5/12/25;Green's;162;;Groceries;Living Expenses;Expense;5;lun;-172
+5/13/25;Trainers;125;;Clothes;Discretionary;Expense;5;mar;-135
+5/13/25;Hangingout/Ticket;175;;Entertainment;Discretionary;Expense;5;mar;-190
+5/14/25;Fashionistas;145;;Clothes;Discretionary;Expense;5;mer;-155
+5/14/25;Uba;23;;Taxi;Transport;Expense;5;mer;-28
+5/15/25;Data With Decision;;5000;Data with Decision;Salary;Income;5;jeu;5200
+5/16/25;Estate Mangement;900;;Rent;Living Expenses;Expense;5;ven;-950
+5/19/25;Green's;205;;Groceries;Living Expenses;Expense;5;lun;-215
+5/22/25;Power source;51,1;;Gas/Electrics;Living Expenses;Expense;5;jeu;-56
+5/24/25;Fuel;78;;Fueling;Transport;Expense;5;sam;-83
+5/26/25;Green's;135,9;;Groceries;Living Expenses;Expense;5;lun;-145
+5/27/25;Cinemas;40,9;;Entertainment;Discretionary;Expense;5;mar;-46
+5/27/25;Fashionistas;99;;Clothes;Discretionary;Expense;5;mar;-108
+5/27/25;Burger;53;;Restaurant;Dining Out;Expense;5;mar;-59
+5/28/25;Uba;28,9;;Taxi;Transport;Expense;5;mer;-33
+5/29/25;Onlne earning;;800;YouTube;Passive;Income;5;jeu;850
+5/30/25;Phone;40;;Phone;Living Expenses;Expense;5;ven;-45
+5/31/25;Sallah give away;45,9;;Gifts;Discretionary;Expense;5;sam;-51
+5/31/25;Online streaming;35;;Entertainment;Discretionary;Expense;5;sam;-39
+6/2/25;Green's;171;;Groceries;Living Expenses;Expense;6;lun;-182
+6/3/25;Suya;37,9;;Restaurant;Dining Out;Expense;6;mar;-43
+6/4/25;Oha soup/White soup;12,9;;Restaurant;Dining Out;Expense;6;mer;-15
+6/5/25;Fuel;64,1;;Fueling;Transport;Expense;6;jeu;-70
+6/9/25;Green's;162,9;;Groceries;Living Expenses;Expense;6;lun;-174
+6/10/25;Trainers;125,9;;Clothes;Discretionary;Expense;6;mar;-137
+6/10/25;Global Fashion;137;;Clothes;Discretionary;Expense;6;mar;-148
+6/11/25;Fashionistas;146,1;;Clothes;Discretionary;Expense;6;mer;-158
+6/11/25;Uba;24,1;;Taxi;Transport;Expense;6;mer;-29
+6/12/25;Data With Decision;;5000;Data with Decision;Salary;Income;6;jeu;5300
+6/13/25;Estate Mangement;900;;Rent;Living Expenses;Expense;6;ven;-960
+6/16/25;Green's;149;;Groceries;Living Expenses;Expense;6;lun;-160
+6/19/25;Power source;52,1;;Gas/Electrics;Living Expenses;Expense;6;jeu;-58
+6/21/25;Fuel;78,9;;Fueling;Transport;Expense;6;sam;-85
+6/23/25;Green's;137;;Groceries;Living Expenses;Expense;6;lun;-148
+6/24/25;Cinemas;41,8;;Entertainment;Discretionary;Expense;6;mar;-48
+6/24/25;Fashionistas;99,9;;Clothes;Discretionary;Expense;6;mar;-110
+6/24/25;Burger;54;;Restaurant;Dining Out;Expense;6;mar;-60
+6/25/25;Uba;30;;Taxi;Transport;Expense;6;mer;-35
+6/26/25;Onlne earning;;1000;YouTube;Passive;Income;6;jeu;1080
+6/27/25;Taken medication;75;;Doctor;Medical;Expense;6;ven;-82
+6/27/25;Phone;40;;Phone;Living Expenses;Expense;6;ven;-46
+6/28/25;Sallah give away;46,8;;Gifts;Discretionary;Expense;6;sam;-52
+6/28/25;Online streaming;35;;Entertainment;Discretionary;Expense;6;sam;-40
+6/30/25;Green's;171,9;;Groceries;Living Expenses;Expense;6;lun;-185
+7/1/25;Suya;39;;Restaurant;Dining Out;Expense;7;mar;-44
+7/2/25;Oha soup/White soup;14;;Restaurant;Dining Out;Expense;7;mer;-16
+7/3/25;Fuel;65;;Fueling;Transport;Expense;7;jeu;-72
+7/7/25;Green's;209;;Groceries;Living Expenses;Expense;7;lun;-225
+7/8/25;Trainers;127;;Clothes;Discretionary;Expense;7;mar;-140
+7/8/25;Sport ware;177,2;;Clothes;Discretionary;Expense;7;mar;-192
+7/9/25;Fashionistas;147,1;;Clothes;Discretionary;Expense;7;mer;-160
+7/9/25;Uba;25;;Taxi;Transport;Expense;7;mer;-30
+7/13/25;Data With Decision;;5000;Data with Decision;Salary;Income;7;dim;5400
+7/14/25;Estate Mangement;900;;Rent;Living Expenses;Expense;7;lun;-970
+7/17/25;Green's;158,2;;Groceries;Living Expenses;Expense;7;jeu;-170
+7/20/25;Power source;53,2;;Gas/Electrics;Living Expenses;Expense;7;dim;-59
+7/22/25;Fuel;79,9;;Fueling;Transport;Expense;7;mar;-87
+7/24/25;Green's;98;;Groceries;Living Expenses;Expense;7;jeu;-108
+7/25/25;Cinemas;42,8;;Entertainment;Discretionary;Expense;7;ven;-49
+7/25/25;Fashionistas;100,9;;Clothes;Discretionary;Expense;7;ven;-112
+7/25/25;Burger;54,9;;Restaurant;Dining Out;Expense;7;ven;-62
+7/26/25;Uba;31;;Taxi;Transport;Expense;7;sam;-36
+7/27/25;Onlne earning;;2340;YouTube;Passive;Income;7;dim;2550
+7/28/25;Phone;40;;Phone;Living Expenses;Expense;7;lun;-46
+7/29/25;Sallah give away;47,9;;Gifts;Discretionary;Expense;7;mar;-54
+7/29/25;Online streaming;35;;Entertainment;Discretionary;Expense;7;mar;-40
+7/31/25;Green's;173;;Groceries;Living Expenses;Expense;7;jeu;-188
+8/1/25;Suya;40,1;;Restaurant;Dining Out;Expense;8;ven;-46
+8/2/25;Oha soup/White soup;15,1;;Restaurant;Dining Out;Expense;8;sam;-18
+8/3/25;Fuel;66;;Fueling;Transport;Expense;8;dim;-73
+8/7/25;Green's;164,9;;Groceries;Living Expenses;Expense;8;jeu;-180
+8/8/25;Trainers;127,9;;Clothes;Discretionary;Expense;8;ven;-142
+8/8/25;Clubing;300;;Entertainment;Discretionary;Expense;8;ven;-340
+8/9/25;Fashionistas;148,1;;Clothes;Discretionary;Expense;8;sam;-162
+8/9/25;Uba;26,1;;Taxi;Transport;Expense;8;sam;-32
+8/14/25;Data With Decision;;5000;Data with Decision;Salary;Income;8;jeu;5500
+8/14/25;Estate Mangement;900;;Rent;Living Expenses;Expense;8;jeu;-980
+8/20/25;Power source;54,1;;Gas/Electrics;Living Expenses;Expense;8;mer;-60
+8/22/25;Fuel;81;;Fueling;Transport;Expense;8;ven;-90
+8/24/25;Green's;139,1;;Groceries;Living Expenses;Expense;8;dim;-152
+8/25/25;Cinemas;43,9;;Entertainment;Discretionary;Expense;8;lun;-50
+8/25/25;Fashionistas;101,8;;Clothes;Discretionary;Expense;8;lun;-114
+8/25/25;Burger;55,9;;Restaurant;Dining Out;Expense;8;lun;-64
+8/26/25;Uba;32;;Taxi;Transport;Expense;8;mar;-38
+8/27/25;Onlne earning;;1000;YouTube;Passive;Income;8;mer;1100
+8/28/25;Taken medication;75;;Doctor;Medical;Expense;8;jeu;-85
+8/28/25;Phone;40;;Phone;Living Expenses;Expense;8;jeu;-48
+8/29/25;Sallah give away;49;;Gifts;Discretionary;Expense;8;ven;-56
+8/29/25;Online streaming;35;;Entertainment;Discretionary;Expense;8;ven;-42
+8/31/25;Green's;174;;Groceries;Living Expenses;Expense;8;dim;-190
+9/7/25;Green's;165,8;;Groceries;Living Expenses;Expense;9;dim;-182
+9/8/25;Trainers;128,8;;Clothes;Discretionary;Expense;9;lun;-145
+9/8/25;Home d�cor;235;;Furnishings;Discretionary;Expense;9;lun;-260
+9/9/25;Fashionistas;149,2;;Clothes;Discretionary;Expense;9;mar;-165
+9/9/25;Uba;27,2;;Taxi;Transport;Expense;9;mar;-34
+9/13/25;Data With Decision;;5000;Data with Decision;Salary;Income;9;sam;5600
+9/13/25;Estate Mangement;900;;Rent;Living Expenses;Expense;9;sam;-990
+9/17/25;Green's;119;;Groceries;Living Expenses;Expense;9;mer;-132
+9/20/25;Power source;55;;Gas/Electrics;Living Expenses;Expense;9;sam;-62
+9/22/25;Fuel;82,1;;Fueling;Transport;Expense;9;lun;-92
+9/24/25;Green's;140,2;;Groceries;Living Expenses;Expense;9;mer;-155
+9/25/25;Cinemas;44,9;;Entertainment;Discretionary;Expense;9;jeu;-52
+9/25/25;Fashionistas;102,9;;Clothes;Discretionary;Expense;9;jeu;-116
+9/25/25;Burger;56,9;;Restaurant;Dining Out;Expense;9;jeu;-66
+9/26/25;Uba;33,1;;Taxi;Transport;Expense;9;ven;-40
+9/27/25;Onlne earning;;100;YouTube;Passive;Income;9;sam;120
+9/28/25;Phone;40;;Phone;Living Expenses;Expense;9;sam;-48
+9/29/25;Sallah give away;50,1;;Gifts;Discretionary;Expense;9;lun;-58
+9/29/25;Online streaming;35;;Entertainment;Discretionary;Expense;9;lun;-42
+10/1/25;Green's;234;;Groceries;Living Expenses;Expense;10;mer;-255
+10/2/25;Suya;42,1;;Restaurant;Dining Out;Expense;10;jeu;-48
+10/3/25;Oha soup/White soup;17,1;;Restaurant;Dining Out;Expense;10;ven;-20
+10/4/25;Fuel;67,9;;Fueling;Transport;Expense;10;sam;-76
+10/8/25;Green's;166,9;;Groceries;Living Expenses;Expense;10;mer;-185
+10/9/25;Trainers;129,9;;Clothes;Discretionary;Expense;10;jeu;-145
+10/9/25;Hangingout/Ticket;180,3;;Entertainment;Discretionary;Expense;10;jeu;-205
+10/10/25;Fashionistas;150,1;;Clothes;Discretionary;Expense;10;ven;-168
+10/10/25;Uba;28,2;;Taxi;Transport;Expense;10;ven;-35
+10/13/25;Data With Decision;;5000;Data with Decision;Salary;Income;10;lun;5800
+10/14/25;Estate Mangement;900;;Rent;Living Expenses;Expense;10;mer;-1000
+10/16/25;Feedings;15;;Restaurant;Dining Out;Expense;10;jeu;-18
+10/21/25;Power source;56,1;;Gas/Electrics;Living Expenses;Expense;10;mar;-63
+10/23/25;Fuel;83,1;;Fueling;Transport;Expense;10;jeu;-94
+10/25/25;Green's;141,1;;Groceries;Living Expenses;Expense;10;sam;-158
+10/26/25;Cinemas;45,8;;Entertainment;Discretionary;Expense;10;dim;-54
+10/26/25;Fashionistas;103,8;;Clothes;Discretionary;Expense;10;dim;-118
+10/26/25;Burger;58;;Restaurant;Dining Out;Expense;10;dim;-68
+10/27/25;Uba;34,2;;Taxi;Transport;Expense;10;lun;-42
+10/28/25;Onlne earning;;200;YouTube;Passive;Income;10;mar;240
+11/8/25;Green's;193;;Groceries;Living Expenses;Expense;11;sam;-215
+11/9/25;Trainers;130,8;;Clothes;Discretionary;Expense;11;dim;-148
+11/9/25;Home d�cor;181,4;;Furnishings;Discretionary;Expense;11;dim;-205
+11/10/25;Fashionistas;151,2;;Clothes;Discretionary;Expense;11;lun;-170
+11/10/25;Uba;29,3;;Taxi;Transport;Expense;11;lun;-36
+11/13/25;Data With Decision;;5000;Data with Decision;Salary;Income;11;jeu;6000
+11/16/25;Estate Mangement;900;;Rent;Living Expenses;Expense;11;dim;-1050
+11/18/25;Green's;137;;Groceries;Living Expenses;Expense;11;mar;-155
+11/21/25;Power source;57;;Gas/Electrics;Living Expenses;Expense;11;ven;-65
+11/23/25;Fuel;84,2;;Fueling;Transport;Expense;11;dim;-96
+11/25/25;Green's;142,1;;Groceries;Living Expenses;Expense;11;mar;-160
+11/26/25;Cinemas;46,8;;Entertainment;Discretionary;Expense;11;mer;-55
+11/26/25;Fashionistas;104,7;;Clothes;Discretionary;Expense;11;mer;-120
+11/26/25;Burger;59,1;;Restaurant;Dining Out;Expense;11;mer;-70
+11/27/25;Uba;35,1;;Taxi;Transport;Expense;11;jeu;-44
+11/28/25;Onlne earning;;800;YouTube;Passive;Income;11;ven;900
+11/29/25;Phone;40;;Phone;Living Expenses;Expense;11;sam;-50
+11/30/25;Sallah give away;52,1;;Gifts;Discretionary;Expense;11;dim;-60
+12/2/25;Green's;177;;Groceries;Living Expenses;Expense;12;mar;-200
+12/5/25;Fuel;69,7;;Fueling;Transport;Expense;12;ven;-80
+12/9/25;Green's;223;;Groceries;Living Expenses;Expense;12;mar;-250
+12/10/25;Trainers;132,9;;Clothes;Discretionary;Expense;12;mer;-150
+12/10/25;Global Fashion;175;;Clothes;Discretionary;Expense;12;mer;-195
+12/11/25;Fashionistas;153,4;;Clothes;Discretionary;Expense;12;jeu;-175
+12/11/25;Uba;31,2;;Taxi;Transport;Expense;12;jeu;-40
+12/14/25;Data With Decision;;5000;Data with Decision;Salary;Income;12;dim;6200
+12/17/25;Estate Mangement;900;;Rent;Living Expenses;Expense;12;mer;-1100
+12/19/25;Green's;163,4;;Groceries;Living Expenses;Expense;12;ven;-185
+12/22/25;Power source;58,1;;Gas/Electrics;Living Expenses;Expense;12;lun;-67
+12/24/25;Fuel;85,3;;Fueling;Transport;Expense;12;mer;-98
+12/26/25;Green's;143;;Groceries;Living Expenses;Expense;12;ven;-162
+12/27/25;Cinemas;47,8;;Entertainment;Discretionary;Expense;12;sam;-57
+12/27/25;Fashionistas;105,8;;Clothes;Discretionary;Expense;12;sam;-122
+12/27/25;Burger;60,1;;Restaurant;Dining Out;Expense;12;sam;-72
+12/28/25;Uba;36,2;;Taxi;Transport;Expense;12;dim;-46
+12/29/25;Onlne earning;;100;YouTube;Passive;Income;12;lun;130
+1/2/26;Green's;177,9;;Groceries;Living Expenses;Expense;1;ven;-202
+1/5/26;Fuel;70,6;;Fueling;Transport;Expense;1;lun;-82
+1/9/26;Green's;223;;Groceries;Living Expenses;Expense;1;ven;-250
+1/10/26;Trainers;132,9;;Clothes;Discretionary;Expense;1;sam;-152
+1/10/26;Global Fashion;175;;Clothes;Discretionary;Expense;1;sam;-200
+1/11/26;Fashionistas;153,4;;Clothes;Discretionary;Expense;1;dim;-178
+1/11/26;Uba;31,2;;Taxi;Transport;Expense;1;dim;-42
+1/14/26;Data With Decision;;5000;Data with Decision;Salary;Income;1;mer;6500
+1/17/26;Estate Mangement;900;;Rent;Living Expenses;Expense;1;sam;-1150
+1/19/26;Green's;105;;Groceries;Living Expenses;Expense;1;lun;-122
+1/22/26;Power source;59;;Gas/Electrics;Living Expenses;Expense;1;jeu;-70
+1/24/26;Fuel;86,4;;Fueling;Transport;Expense;1;sam;-100
+1/26/26;Green's;143,9;;Groceries;Living Expenses;Expense;1;lun;-165
+1/27/26;Cinemas;48,8;;Entertainment;Discretionary;Expense;1;mar;-58
+1/27/26;Fashionistas;106,7;;Clothes;Discretionary;Expense;1;mar;-125
+1/27/26;Burger;61,1;;Restaurant;Dining Out;Expense;1;mar;-74
+1/28/26;Uba;37,2;;Taxi;Transport;Expense;1;mer;-48
+1/29/26;Onlne earning;;100;YouTube;Passive;Income;1;jeu;140
+1/30/26;Taken medication;75;;Doctor;Medical;Expense;1;ven;-90
+1/30/26;Phone;40;;Phone;Living Expenses;Expense;1;ven;-52
+1/31/26;Sallah give away;54,1;;Gifts;Discretionary;Expense;1;sam;-64
+2/2/26;Green's;178,9;;Groceries;Living Expenses;Expense;2;lun;-205
+2/5/26;Fuel;71,5;;Fueling;Transport;Expense;2;jeu;-84
+2/9/26;Green's;189;;Groceries;Living Expenses;Expense;2;lun;-215
+2/10/26;Trainers;133,8;;Clothes;Discretionary;Expense;2;mar;-155
+2/10/26;Hangingout/Ticket;184,4;;Entertainment;Discretionary;Expense;2;mar;-210
+2/11/26;Fashionistas;154,5;;Clothes;Discretionary;Expense;2;mer;-180
+2/11/26;Uba;32,1;;Taxi;Transport;Expense;2;mer;-44
+2/11/26;Foodary;15;;Restaurant;Dining Out;Expense;2;mer;-20

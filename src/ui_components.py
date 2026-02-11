@@ -389,7 +389,7 @@ def render_badge(text: str, badge_type: str = "success"):
     return f'<span class="badge badge-{badge_type}">{text}</span>'
 
 
-def format_currency(amount: float, currency: str = "€") -> str:
+def format_currency(amount: float, currency: str = "Dt") -> str:
     """
     Formate un montant en devise.
     

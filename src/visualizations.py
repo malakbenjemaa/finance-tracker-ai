@@ -124,7 +124,7 @@ def plot_balance_evolution_with_prediction(
         name='Solde Historique',
         line=dict(color=COLOR_PALETTE['accent'], width=3),
         marker=dict(size=8, color=COLOR_PALETTE['accent']),
-        hovertemplate='<b>Date:</b> %{x|%B %Y}<br><b>Solde:</b> %{y:.2f}€<extra></extra>'
+        hovertemplate='<b>Date:</b> %{x|%B %Y}<br><b>Solde:</b> %{y:.2f}Dt<extra></extra>'
     ))
     
     # Ajout des prédictions si disponibles
@@ -139,7 +139,7 @@ def plot_balance_evolution_with_prediction(
             mode='lines',
             name='Prédiction (6 mois)',
             line=dict(color=COLOR_PALETTE['danger'], width=2, dash='dash'),
-            hovertemplate='<b>Date:</b> %{x|%B %Y}<br><b>Solde Prévu:</b> %{y:.2f}€<extra></extra>'
+            hovertemplate='<b>Date:</b> %{x|%B %Y}<br><b>Solde Prévu:</b> %{y:.2f}Dt<extra></extra>'
         ))
     
     fig.update_layout(**get_base_layout("📈 Évolution du Solde Cumulé", height=450, dark_mode=dark_mode))
@@ -213,7 +213,7 @@ def plot_sunburst_category_hierarchy(df: pd.DataFrame, dark_mode: bool = True) -
             ],
             line=dict(color=COLOR_PALETTE['dark_bg'], width=2)
         ),
-        hovertemplate='<b>%{label}</b><br>Montant: %{value:.2f}€<br>Pourcentage: %{percentParent}<extra></extra>'
+        hovertemplate='<b>%{label}</b><br>Montant: %{value:.2f}Dt<br>Pourcentage: %{percentParent}<extra></extra>'
     ))
     
     layout = get_base_layout("🌞 Hiérarchie des Dépenses (Category → Sub-category)", height=600, dark_mode=dark_mode)
@@ -250,7 +250,7 @@ def plot_expenses_by_category_bar(df: pd.DataFrame, dark_mode: bool = True) -> g
             color=colors,
             line=dict(color=COLOR_PALETTE['dark_bg'], width=1)
         ),
-        hovertemplate='<b>%{y}</b><br>Montant: %{x:.2f}€<extra></extra>'
+        hovertemplate='<b>%{y}</b><br>Montant: %{x:.2f}Dt<extra></extra>'
     ))
     
     fig.update_layout(**get_base_layout("💳 Dépenses par Catégorie", height=400, dark_mode=dark_mode))
@@ -282,7 +282,7 @@ def plot_income_vs_expenses_timeline(df: pd.DataFrame, dark_mode: bool = True) -
         y=monthly_income['Amount'],
         name='Revenus',
         marker_color=COLOR_PALETTE['accent'],
-        hovertemplate='<b>Revenus</b><br>Date: %{x|%B %Y}<br>Montant: %{y:.2f}€<extra></extra>'
+        hovertemplate='<b>Revenus</b><br>Date: %{x|%B %Y}<br>Montant: %{y:.2f}Dt<extra></extra>'
     ))
     
     # Dépenses
@@ -291,7 +291,7 @@ def plot_income_vs_expenses_timeline(df: pd.DataFrame, dark_mode: bool = True) -
         y=monthly_expense['Amount'],
         name='Dépenses',
         marker_color=COLOR_PALETTE['danger'],
-        hovertemplate='<b>Dépenses</b><br>Date: %{x|%B %Y}<br>Montant: %{y:.2f}€<extra></extra>'
+        hovertemplate='<b>Dépenses</b><br>Date: %{x|%B %Y}<br>Montant: %{y:.2f}Dt<extra></extra>'
     ))
     
     fig.update_layout(**get_base_layout("📊 Revenus vs Dépenses (Mensuel)", height=400, dark_mode=dark_mode))
@@ -330,7 +330,7 @@ def plot_anomalies_scatter(df: pd.DataFrame, dark_mode: bool = True) -> go.Figur
             customdata=normal_df[['Description', 'Category', 'Weekday']],
             hovertemplate='<b>%{customdata[0]}</b><br>' +
                          'Date: %{x|%d/%m/%Y} (%{customdata[2]})<br>' +
-                         'Montant: %{y:.2f}€<br>' +
+                         'Montant: %{y:.2f}Dt<br>' +
                          'Catégorie: %{customdata[1]}<extra></extra>'
         ))
     
@@ -350,7 +350,7 @@ def plot_anomalies_scatter(df: pd.DataFrame, dark_mode: bool = True) -> go.Figur
             customdata=anomaly_df[['Description', 'Category', 'Weekday']],
             hovertemplate='<b>⚠️ ANOMALIE: %{customdata[0]}</b><br>' +
                          'Date: %{x|%d/%m/%Y} (%{customdata[2]})<br>' +
-                         'Montant: %{y:.2f}€<br>' +
+                         'Montant: %{y:.2f}Dt<br>' +
                          'Catégorie: %{customdata[1]}<extra></extra>'
         ))
     
@@ -390,7 +390,7 @@ def plot_spending_by_weekday(df: pd.DataFrame, dark_mode: bool = True) -> go.Fig
             ],
             line=dict(color=COLOR_PALETTE['dark_bg'], width=1)
         ),
-        hovertemplate='<b>%{x}</b><br>Dépense moyenne: %{y:.2f}€<extra></extra>'
+        hovertemplate='<b>%{x}</b><br>Dépense moyenne: %{y:.2f}Dt<extra></extra>'
     ))
     
     fig.update_layout(**get_base_layout("📅 Dépenses Moyennes par Jour de Semaine", height=400, dark_mode=dark_mode))

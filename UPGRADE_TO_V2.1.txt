@@ -1,0 +1,170 @@
+================================================================================
+                    MISE À JOUR VERS V2.1 - GUIDE RAPIDE
+                    Financial Budget Tracker - Dashboard Redesign
+================================================================================
+
+🎉 NOUVEAUTÉS V2.1
+
+✅ Navigation mensuelle (sidebar)
+✅ Résumé budgétaire du mois
+✅ Income Sources panel
+✅ Assets panel (top dépenses)
+✅ Notifications intelligentes (ML)
+✅ Income Goal avec barre de progression
+✅ Onglets d'analyses détaillées
+✅ Design moderne inspiré du prototype
+
+================================================================================
+                          FICHIERS DISPONIBLES
+================================================================================
+
+📄 app.py       → Version V2.0 (originale avec corrections)
+📄 app_v2.py    → Version V2.1 (nouveau design, recommandée)
+
+================================================================================
+                          LANCEMENT DES VERSIONS
+================================================================================
+
+# Version V2.1 (Nouvelle - Recommandée)
+streamlit run app_v2.py
+
+# Version V2.0 (Précédente - Stable)
+streamlit run app.py
+
+================================================================================
+                      NOUVELLES FONCTIONNALITÉS V2.1
+================================================================================
+
+1. 📅 NAVIGATION MENSUELLE
+   - Dropdown dans la sidebar
+   - Sélection rapide du mois
+   - Mise à jour automatique de tout le dashboard
+
+2. 💰 RÉSUMÉ BUDGÉTAIRE
+   - Total Net Worth (solde du mois)
+   - Revenus du mois
+   - Dépenses du mois
+   - Taux d'épargne (calculé automatiquement)
+
+3. 💵 INCOME SOURCES
+   - Top 4 sources de revenus du mois
+   - Montants détaillés
+   - Design avec fonds colorés
+
+4. 💎 ASSETS PANEL
+   - Total des dépenses
+   - Top 3 catégories de dépenses
+   - Pourcentages calculés
+
+5. 🔔 NOTIFICATIONS
+   - Anomalies détectées (ML)
+   - Astuces personnalisées
+   - Alertes visuelles
+
+6. 🎯 INCOME GOAL
+   - Objectif basé sur la moyenne
+   - Barre de progression
+   - Prévision mois suivant (ML)
+
+7. 📊 ONGLETS D'ANALYSES
+   - Évolution (solde + prédictions)
+   - Catégories (sunburst + barres)
+   - Patterns (jour de semaine)
+   - Anomalies (scatter + top 5)
+
+================================================================================
+                          MIGRATION V2.0 → V2.1
+================================================================================
+
+Aucune migration nécessaire !
+
+Les deux versions coexistent:
+- app.py    → V2.0 (garde toutes les fonctionnalités originales)
+- app_v2.py → V2.1 (ajoute les nouvelles fonctionnalités)
+
+Même dataset, mêmes modules (src/), zéro conflit.
+
+================================================================================
+                          TESTS DE VALIDATION
+================================================================================
+
+$ python test_simple.py
+
+✅ Dependencies installed
+✅ Files structure OK
+✅ Custom modules imported
+✅ Dataset loaded (486 transactions)
+✅ ML models trained successfully
+
+SUCCESS: All tests passed!
+
+================================================================================
+                      DESIGN INSPIRÉ DU PROTOTYPE
+================================================================================
+
+Fichier de référence visualisé:
+📸 Capture d'écran "Streamlit dashboard redesign"
+
+Éléments reproduits:
+✅ Navigation mensuelle (sidebar gauche)
+✅ Available Balance en grand
+✅ Income Sources panel (gauche)
+✅ Income & Expenses graph (centre)
+✅ Assets panel (droite)
+✅ Notifications section
+✅ Income Goal avec progress bar
+✅ Palette de couleurs moderne
+
+================================================================================
+                          COMPATIBILITÉ
+================================================================================
+
+✅ Python 3.8+
+✅ Streamlit 1.31+
+✅ Même dataset (Dataset.csv)
+✅ Tous les modules src/ conservés
+✅ Configuration (config.py) partagée
+✅ Tests (test_simple.py) fonctionnent pour les deux
+
+================================================================================
+                          RECOMMANDATION
+================================================================================
+
+┌───────────────────────────────────────────────────────┐
+│                                                       │
+│   🚀 UTILISEZ app_v2.py POUR LA V2.1                 │
+│                                                       │
+│   ✅ Interface plus moderne                          │
+│   ✅ Navigation mensuelle                            │
+│   ✅ Meilleure UX                                    │
+│   ✅ Toutes les fonctionnalités V2.0 incluses       │
+│                                                       │
+│   streamlit run app_v2.py                            │
+│                                                       │
+└───────────────────────────────────────────────────────┘
+
+================================================================================
+                          DOCUMENTATION
+================================================================================
+
+📖 V2.1_FEATURES.md      → Détails des nouvelles fonctionnalités
+📖 BUGFIX_REPORT.md      → Corrections appliquées (V2.0.1)
+📖 README.md             → Guide principal
+📖 USER_GUIDE.md         → Guide utilisateur complet
+📖 QUICKSTART.md         → Démarrage rapide
+
+================================================================================
+                          SUPPORT
+================================================================================
+
+Questions ? Consultez:
+1. V2.1_FEATURES.md (nouvelles fonctionnalités)
+2. USER_GUIDE.md (guide complet)
+3. INDEX.md (navigation dans la doc)
+
+Tests:
+python test_simple.py
+
+================================================================================
+
+Bon tracking financier avec la nouvelle interface ! 💰📈
