@@ -235,7 +235,7 @@ Date;Description;Debit;Credit;Sub-category;Category;Category Type;Month Number;W
 5/27/21;Drink;5;;Coffee;Dining Out;Expense;5;jeu;-5
 5/27/21;Green's;165,8;;Groceries;Living Expenses;Expense;5;jeu;-165,8
 5/28/21;Trainers;128,8;;Clothes;Discretionary;Expense;5;ven;-128,8
-5/28/21;Home décor;235;;Furnishings;Discretionary;Expense;5;ven;-235
+5/28/21;Home dï¿½cor;235;;Furnishings;Discretionary;Expense;5;ven;-235
 5/29/21;Fashionistas;149,2;;Clothes;Discretionary;Expense;5;sam;-149,2
 5/29/21;Uba;27,2;;Taxi;Transport;Expense;5;sam;-27,2
 5/31/21;Foodary;15;;Restaurant;Dining Out;Expense;5;lun;-15
@@ -333,7 +333,7 @@ Date;Description;Debit;Credit;Sub-category;Category;Category Type;Month Number;W
 7/28/21;Drink;5;;Coffee;Dining Out;Expense;7;mer;-5
 7/28/21;Green's;193;;Groceries;Living Expenses;Expense;7;mer;-193
 7/29/21;Trainers;130,8;;Clothes;Discretionary;Expense;7;jeu;-130,8
-7/29/21;Home décor;181,4;;Furnishings;Discretionary;Expense;7;jeu;-181,4
+7/29/21;Home dï¿½cor;181,4;;Furnishings;Discretionary;Expense;7;jeu;-181,4
 7/30/21;Fashionistas;151,2;;Clothes;Discretionary;Expense;7;ven;-151,2
 7/30/21;Uba;29,3;;Taxi;Transport;Expense;7;ven;-29,3
 7/30/21;Foodary;15;;Restaurant;Dining Out;Expense;7;ven;-15

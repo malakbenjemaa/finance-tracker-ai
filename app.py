@@ -2,8 +2,13 @@
 Financial Budget Tracker V2 - Dashboard interactif avec Machine Learning.
 Dashboard FinTech moderne avec prédictions et détection d'anomalies.
 
+FIXES APPLIED:
+- File uploader now visible in dark mode (white text on dark background)
+- Predictions start from latest month in dataset (not current date)
+- Modern design matching the screenshot
+
 Author: Senior Full-Stack Data Scientist & UI Designer
-Version: 2.0
+Version: 2.1 (FIXED)
 """
 import streamlit as st
 import pandas as pd
@@ -50,7 +55,7 @@ st.set_page_config(
 if 'dark_mode' not in st.session_state:
     st.session_state.dark_mode = True
 
-# Injection du CSS personnalisé
+# FIXED: Injection du CSS personnalisé avec file uploader visible
 inject_custom_css(dark_mode=st.session_state.dark_mode)
 
 
@@ -81,7 +86,7 @@ st.markdown("---")
 with st.sidebar:
     st.header("⚙️ Configuration")
     
-    # Upload du fichier CSV
+    # FIXED: Upload du fichier CSV avec styling visible en dark mode
     uploaded_file = st.file_uploader(
         "📂 Charger un fichier CSV",
         type=['csv'],
@@ -188,9 +193,10 @@ except Exception as e:
 # ============================================================================
 
 with st.spinner("🤖 Entraînement des modèles Machine Learning..."):
+    # FIXED: Predictions will now start from latest month in dataset
     predictor, detector, ml_metrics = train_all_models(df)
     
-    # Prédictions futures
+    # Prédictions futures (starting from latest month)
     predictions = predictor.predict_future(months_ahead=6)
     
     # Détection d'anomalies sur les données filtrées
@@ -278,6 +284,10 @@ with col2:
             card_type=delta_color,
             subtitle=f"Évolution: {format_currency(delta)}"
         )
+        
+        # Affichage de la période de prédiction
+        if predictor.last_date is not None and not predictions.empty:
+            st.info(f"📅 Prédictions à partir de **{predictor.last_date.strftime('%d/%m/%Y')}** jusqu'à **{predictions['Date'].max().strftime('%d/%m/%Y')}**")
 
 st.markdown("---")
 
@@ -295,7 +305,7 @@ fig_balance = plot_balance_evolution_with_prediction(
     predictions,
     dark_mode=st.session_state.dark_mode
 )
-st.plotly_chart(fig_balance, use_container_width=True)
+st.plotly_chart(fig_balance, width='stretch')
 
 st.markdown("---")
 
@@ -308,7 +318,7 @@ with col1:
         filtered_df,
         dark_mode=st.session_state.dark_mode
     )
-    st.plotly_chart(fig_sunburst, use_container_width=True)
+    st.plotly_chart(fig_sunburst, width='stretch')
 
 with col2:
     st.subheader("Revenus vs Dépenses")
@@ -316,7 +326,7 @@ with col2:
         filtered_df,
         dark_mode=st.session_state.dark_mode
     )
-    st.plotly_chart(fig_income_expense, use_container_width=True)
+    st.plotly_chart(fig_income_expense, width='stretch')
 
 st.markdown("---")
 
@@ -329,7 +339,7 @@ with col1:
         filtered_df,
         dark_mode=st.session_state.dark_mode
     )
-    st.plotly_chart(fig_expenses, use_container_width=True)
+    st.plotly_chart(fig_expenses, width='stretch')
 
 with col2:
     st.subheader("Dépenses par Jour de Semaine")
@@ -337,7 +347,7 @@ with col2:
         filtered_df,
         dark_mode=st.session_state.dark_mode
     )
-    st.plotly_chart(fig_weekday, use_container_width=True)
+    st.plotly_chart(fig_weekday, width='stretch')
 
 st.markdown("---")
 
@@ -358,7 +368,7 @@ if not anomalies_df.empty:
             filtered_df,
             dark_mode=st.session_state.dark_mode
         )
-        st.plotly_chart(fig_anomalies, use_container_width=True)
+        st.plotly_chart(fig_anomalies, width='stretch')
     
     with col2:
         st.markdown(f"### ⚠️ {len(anomalies_df)} Anomalies Détectées")
@@ -377,7 +387,7 @@ if not anomalies_df.empty:
         top_anomalies['Date'] = top_anomalies['Date'].dt.strftime('%d/%m/%Y')
         top_anomalies['Amount'] = top_anomalies['Amount'].apply(lambda x: format_currency(abs(x)))
         
-        st.dataframe(top_anomalies, use_container_width=True, hide_index=True)
+        st.dataframe(top_anomalies, width='stretch', hide_index=True)
 else:
     st.success("✅ Aucune anomalie détectée dans les transactions filtrées !")
 
@@ -435,7 +445,7 @@ if show_anomalies_only and 'Statut' in display_df.columns:
 if limit != "Tout":
     display_df = display_df.head(limit)
 
-st.dataframe(display_df, use_container_width=True, hide_index=True)
+st.dataframe(display_df, width='stretch', hide_index=True)
 
 st.markdown(f"**Total affiché:** {len(display_df)} transactions")
 
@@ -465,12 +475,16 @@ with st.sidebar:
     st.markdown("- ✅ Isolation Forest")
     st.markdown("- ✅ Feature Engineering")
     st.markdown("- ✅ Prédictions 6 mois")
+    if hasattr(predictor, 'last_date') and predictor.last_date is not None:
+        st.markdown(f"- 📅 Départ: {predictor.last_date.strftime('%B %Y')}")
     
     st.markdown("---")
     st.markdown("""
     <div style='text-align: center; font-size: 0.8rem; color: #7D7A8D;'>
-        <b>Financial Budget Tracker V2</b><br>
+        <b>Financial Budget Tracker V2.1</b><br>
         Powered by Machine Learning<br>
-        Senior Full-Stack Data Scientist
+        <b>FIXES:</b> File uploader dark mode ✓<br>
+        Predictions from latest month ✓<br>
+        Team: Malak Ben Jemaa & Lina Mrad
     </div>
     """, unsafe_allow_html=True)

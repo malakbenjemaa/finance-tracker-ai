@@ -28,6 +28,7 @@ class ExpensePredictor:
         )
         self.is_trained = False
         self.feature_names = ['Month Number', 'Weekday_Num']
+        self.last_date = None  # Stocke la dernière date du dataset
     
     def train(self, df: pd.DataFrame) -> dict:
         """
@@ -44,6 +45,9 @@ class ExpensePredictor:
         
         if len(expense_df) < 10:
             return {'error': 'Pas assez de données pour entraîner le modèle (minimum 10 transactions)'}
+        
+        # Stocker la dernière date du dataset pour les prédictions
+        self.last_date = df['Date'].max()
         
         # Features: Month Number, Weekday
         X = expense_df[self.feature_names].values
@@ -77,7 +81,7 @@ class ExpensePredictor:
     
     def predict_future(self, months_ahead: int = 6) -> pd.DataFrame:
         """
-        Prédit les dépenses pour les N prochains mois.
+        Prédit les dépenses pour les N prochains mois à partir de la dernière date du dataset.
         
         Args:
             months_ahead: Nombre de mois à prédire
@@ -85,16 +89,16 @@ class ExpensePredictor:
         Returns:
             DataFrame avec les prédictions
         """
-        if not self.is_trained:
+        if not self.is_trained or self.last_date is None:
             return pd.DataFrame()
         
-        # Génération des dates futures
-        today = datetime.now()
+        # Génération des dates futures à partir de la dernière date du dataset
+        start_date = self.last_date
         future_dates = []
         predictions = []
         
         for i in range(1, months_ahead + 1):
-            future_date = today + timedelta(days=30 * i)
+            future_date = start_date + timedelta(days=30 * i)
             month_num = future_date.month
             
             # Prédiction pour chaque jour de la semaine
