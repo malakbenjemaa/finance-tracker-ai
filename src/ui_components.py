@@ -372,7 +372,7 @@ def render_footer():
     """
     footer_html = """
     <div class="footer">
-        © Copyright - All rights reserved | Financial Budget Tracker V2 | Powered by Machine Learning
+        © Copyright - All rights reserved | Financial Budget Tracker | Powered by Machine Learning
     </div>
     """
     st.markdown(footer_html, unsafe_allow_html=True)
